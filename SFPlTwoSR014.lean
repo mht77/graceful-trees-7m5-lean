@@ -1,0 +1,414 @@
+import SFPlTwoSS078
+import SFPlTwoSS079
+import SFPlTwoSS081
+import SFPlTwoSS083
+import SFPlTwoSS084
+import SFPlTwoSS085
+import SFPlTwoSS089
+import SFPlTwoSS093
+import SFPlTwoSS096
+import SFPlTwoSS100
+import SFPlTwoSS102
+import SFPlTwoSS103
+import SFPlTwoSS105
+import SFPlTwoSS108
+import SFPlTwoSS112
+import SFPlTwoSS114
+import SFPlTwoSS115
+import SFPlTwoSS116
+import SFPlTwoSS117
+import SFPlTwoSS119
+import SFPlTwoSS120
+import SFPlTwoSS121
+import SFPlTwoSS122
+import SFPlTwoSS124
+import SFPlTwoSS128
+import SFPlTwoSS131
+import SFPlTwoSS132
+import SFPlTwoSS134
+import SFPlTwoSS135
+import SFPlTwoSS137
+import SFPlTwoSS138
+import SFPlTwoSS140
+import SFPlTwoSS141
+import SFPlTwoSS143
+import SFPlTwoSS144
+import SFPlTwoSS145
+import SFPlTwoSS147
+import SFPlTwoSS148
+import SFPlTwoSS150
+import SFPlTwoSS151
+import SFPlTwoSS152
+import SFPlTwoSS153
+import SFPlTwoSS155
+import SFPlTwoSS156
+import SFPlTwoSS157
+import SFPlTwoSS159
+import SFPlTwoSS160
+import SFPlTwoSS161
+import SFPlTwoSS163
+import SFPlTwoSS164
+import SFPlTwoSS166
+import SFPlTwoSS167
+import SFPlTwoSS169
+import SFPlTwoSS171
+import SFPlTwoSS172
+import SFPlTwoSS173
+import SFPlTwoSS174
+import SFPlTwoSS175
+import SFPlTwoSS177
+import SFPlTwoSS178
+import SFPlTwoSS179
+import SFPlTwoSS181
+import SFPlTwoSS182
+import SFPlTwoSS183
+import SFPlTwoSS185
+import SFPlTwoSS186
+import SFPlTwoSS188
+import SFPlTwoSS189
+import SFPlTwoSS191
+import SFPlTwoSS193
+import SFPlTwoSS195
+import SFPlTwoSS196
+import SFPlTwoSS198
+import SFPlTwoSS200
+import SFPlTwoSS201
+import SFPlTwoSS202
+import SFPlTwoSS203
+import SFPlTwoSS204
+import SFPlTwoSS205
+import SFPlTwoSS206
+import SFPlTwoSS208
+import SFPlTwoSS209
+import SFPlTwoSS210
+import SFPlTwoSS211
+import SFPlTwoSS212
+import SFPlTwoSS213
+import SFPlTwoSS214
+import SFPlTwoSS215
+import SFPlTwoSS216
+import SFPlTwoSS218
+import SFPlTwoSS219
+import SFPlTwoSS220
+import SFPlTwoSS221
+import SFPlTwoSS222
+import SFPlTwoSS224
+import SFPlTwoSS225
+import SFPlTwoSS226
+import SFPlTwoSS227
+import SFPlTwoSS228
+import SFPlTwoSS230
+import SFPlTwoSS231
+import SFPlTwoSS232
+import SFPlTwoSS234
+import SFPlTwoSS235
+import SFPlTwoSS236
+import SFPlTwoSS237
+import SFPlTwoSS238
+import SFPlTwoSS239
+import SFPlTwoSS240
+import SFPlTwoSS242
+import SFPlTwoSS243
+import SFPlTwoSS245
+import SFPlTwoSS246
+import SFPlTwoSS247
+import SFPlTwoSS248
+import SFPlTwoSS249
+import SFPlTwoSS250
+import SFPlTwoSS251
+import SFPlTwoSS252
+import SFPlTwoSS253
+import SFPlTwoSS254
+import SFPlTwoSS255
+import SFPlTwoSS256
+import SFPlTwoSS257
+import SFPlTwoSS258
+import SFPlTwoSS259
+import SFPlTwoSS261
+import SFPlRd000
+import SFPlRd001
+import SFPlRd002
+import SFPlRd003
+import SFPlRd004
+import SFPlRd005
+import SFPlRd006
+import SFPlRd011
+import SFPlRd012
+import SFPlRd014
+import SFPlRd016
+import SFPlRd017
+import SFPlRd019
+import SFPlRd021
+import SFPlRd022
+import SFPlRd023
+import SFPlRd031
+import SFPlRd034
+import SFPlRd035
+import SFPlRd039
+import SFPlRd043
+import SFPlRd048
+import SFPlRd049
+import SFPlRd056
+import SFPlRd057
+import SFPlRd060
+import SFPlRd067
+import SFPlRd068
+import SFPlRd076
+import SFPlRd080
+import SFPlRd088
+import SFPlRd090
+import SFPlRd092
+import SFPlRd094
+import SFPlRd098
+import SFPlRd102
+import SFPlRd117
+import SFPlRd125
+import SFPlRd131
+import SFPlRd134
+import SFPlRd143
+import SFPlRd150
+import SFPlRd151
+import SFPlRd153
+import SFPlRd155
+import SFPlRd156
+import SFPlRd158
+import SFPlRd161
+import SFPlRd163
+import SFPlRd165
+import SFPlRd168
+import SFPlRd170
+import SFPlRd171
+import SFPlRd173
+import SFPlRd174
+import SFPlRd176
+import SFPlRd178
+import SFPlRd180
+import SFPlRd183
+import SFPlRd187
+import SFPlRd190
+import SFPlRd193
+import SFPlRd195
+import SFPlRd196
+import SFPlRd198
+import SFPlRd201
+import SFPlRd203
+import SFPlRd205
+import SFPlRd206
+import SFPlRd208
+import SFPlRd213
+import SFPlRd215
+import SFPlRd216
+import SFPlRd217
+import SFPlRd218
+import SFPlRd219
+import SFPlRd222
+import SFPlRd223
+import SFPlRd224
+import SFPlRd225
+import SFPlRd226
+import SFPlRd228
+import SFPlRd229
+import SFPlRd230
+import SFPlRd233
+import SFPlRd234
+import SFPlRd235
+import SFPlRd236
+import SFPlRd237
+import SFPlRd239
+import SFPlRd240
+import SFPlRd241
+import SFPlRd243
+import SFPlRd244
+import SFPlRd246
+import SFPlRd248
+import SFPlRd250
+import SFPlRd251
+import SFPlRd253
+import SFPlRd255
+import SFPlRd259
+import SFPlRd261
+import SFPlRd264
+import SFPlRd269
+import SFPlRd271
+import SFPlRd272
+import SFPlRd273
+import SFPlRd274
+import SFPlRd275
+import SFPlRd279
+import SFPlRd281
+import SFPlRd282
+import SFPlRd283
+import SFPlRd288
+import SFPlRd290
+import SFPlRd291
+import SFPlRd292
+import SFPlRd294
+import SFPlRd295
+import SFPlRd296
+import SFPlRd297
+import SFPlRd299
+import SFPlRd300
+import SFPlRd301
+import SFPlRd304
+import SFPlRd305
+import SFPlRd306
+import SFPlRd308
+import SFPlRd309
+import SFPlRd311
+import SFPlRd313
+import SFPlRd315
+import SFPlRd317
+import SFPlRd323
+import SFPlRd324
+import SFPlRd325
+import SFPlRd326
+import SFPlRd328
+import SFPlRd330
+import SFPlRd331
+import SFPlRd332
+import SFPlRd334
+import SFPlRd335
+import SFPlRd337
+import SFPlRd339
+import SFPlRd340
+import SFPlRd341
+import SFPlRd343
+import SFPlRd345
+import SFPlRd349
+import SFPlRd356
+import SFPlRd357
+import SFPlRd358
+import SFPlRd360
+import SFPlRd361
+import SFPlRd362
+import SFPlRd364
+import SFPlRd365
+import SFPlRd367
+import SFPlRd368
+import SFPlRd370
+import SFPlRd372
+import SFPlRd374
+import SFPlRd376
+import SFPlRd379
+import SFPlRd380
+import SFPlRd382
+import SFPlRd384
+import SFPlRd386
+import SFPlRd394
+import SFPlRd398
+import SFPlRd400
+import SFPlRd404
+import SFPlRd414
+import SFPlRd417
+import SFPlRd418
+import SFPlRd419
+import SFPlRd420
+import SFPlRd421
+import SFPlRd422
+import SFPlRd423
+import SFPlRd427
+import SFPlRd428
+import SFPlRd429
+import SFPlRd434
+import SFPlRd435
+import SFPlRd436
+import SFPlRd438
+import SFPlRd439
+import SFPlRd440
+import SFPlRd442
+import SFPlRd443
+import SFPlRd445
+import SFPlRd446
+import SFPlRd448
+import SFPlRd450
+import SFPlRd452
+import SFPlRd454
+import SFPlRd457
+import SFPlRd458
+import SFPlRd459
+import SFPlRd462
+import SFPlRd463
+import SFPlRd464
+import SFPlRd466
+import SFPlRd467
+import SFPlRd469
+import SFPlRd471
+import SFPlRd473
+import SFPlRd480
+import SFPlRd481
+import SFPlRd482
+import SFPlRd484
+import SFPlRd485
+import SFPlRd487
+import SFPlRd488
+import SFPlRd491
+import SFPlRd496
+import SFPlRd497
+import SFPlRd500
+import SFPlRd503
+import SFPlRd510
+import SFPlRd511
+import SFPlRd512
+import SFPlRd517
+import SFPlRd519
+import SFPlRd520
+import SFPlRd522
+import SFPlRd525
+import SFPlRd526
+import SFPlRd529
+import SFPlRd532
+import SFPlRd533
+import SFPlRd535
+import SFPlRd536
+import SFPlRd539
+import SFPlRd544
+import SFPlRd550
+import SFPlRd557
+import SFPlRd558
+import SFPlRd560
+import SFPlRd562
+import SFPlRd567
+import SFPlRd579
+import SFPlRd582
+
+/-! Generated by work/place/twoS_emit.py. -/
+
+namespace SevenFifths
+
+theorem twoSR140 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 5, 6, 0, 4, 0, 0⟩ : Tup), [(16, 15)]) :=
+  codes_mem (L := [[[0, 1], [0, 1], [0, 1], [0, 1], [1, 1]], [[0, 1], [0, 1], [0, 1], [1], [0, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 2), (1, 1), (1, 1), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS140_00⟩ (fcons ⟨[(0, 1), (1, 1), (1, 1), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS140_01⟩ fnil))
+
+theorem twoSR141 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 6, 6, 0, 5, 0, 0⟩ : Tup), [(18, 16)]) :=
+  codes_mem (L := [[[0, 1], [0, 1], [0, 1], [0, 1], [0, 1], [1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (1, 1), (1, 1), (1, 1), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS141_00⟩ fnil)
+
+theorem twoSR142 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 2, 8, 0, 0, 0, 0⟩ : Tup), [(11, 15)]) :=
+  codes_mem (L := [[[1], [1, 1, 1, 1, 1, 1, 1]], [[1, 1], [1, 1, 1, 1, 1, 1]], [[1, 1, 1], [1, 1, 1, 1, 1]], [[1, 1, 1, 1], [1, 1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS142_00⟩ (fcons ⟨[(0, 2), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS142_01⟩ (fcons ⟨[(0, 3), (0, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS142_02⟩ (fcons ⟨[(0, 4), (0, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS142_03⟩ fnil))))
+
+theorem twoSR143 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 2, 11, 3, 0, 0, 0⟩ : Tup), [(14, 24)]) :=
+  codes_mem (L := [[[1], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]], [[1, 1], [1, 1, 1, 1, 1, 1, 1, 1, 1]], [[1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1]], [[1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1]], [[1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 10)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS143_00⟩ (fcons ⟨[(0, 2), (0, 9)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS143_01⟩ (fcons ⟨[(0, 3), (0, 8)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS143_02⟩ (fcons ⟨[(0, 4), (0, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS143_03⟩ (fcons ⟨[(0, 5), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS143_04⟩ fnil)))))
+
+theorem twoSR144 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 3, 11, 3, 1, 0, 0⟩ : Tup), [(16, 25)]) :=
+  codes_mem (L := [[[0, 1], [1], [1, 1, 1, 1, 1, 1, 1, 1, 1]], [[0, 1], [1, 1], [1, 1, 1, 1, 1, 1, 1, 1]], [[0, 1], [1, 1, 1], [1, 1, 1, 1, 1, 1, 1]], [[0, 1], [1, 1, 1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1], [1, 1, 1, 1, 1], [1, 1, 1, 1, 1]], [[1], [1], [0, 1, 1, 1, 1, 1, 1, 1, 1, 1]], [[1], [0, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1]], [[1], [1, 1], [0, 1, 1, 1, 1, 1, 1, 1, 1]], [[1], [0, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1]], [[1], [1, 1, 1], [0, 1, 1, 1, 1, 1, 1, 1]], [[1], [0, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]], [[1], [1, 1, 1, 1], [0, 1, 1, 1, 1, 1, 1]], [[1], [0, 1, 1, 1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1, 1], [1, 1], [1, 1, 1, 1, 1, 1, 1]], [[0, 1, 1], [1, 1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1, 1]], [[1, 1], [1, 1], [0, 1, 1, 1, 1, 1, 1, 1]], [[1, 1], [0, 1, 1, 1], [1, 1, 1, 1, 1, 1]], [[1, 1], [1, 1, 1], [0, 1, 1, 1, 1, 1, 1]], [[1, 1], [0, 1, 1, 1, 1], [1, 1, 1, 1, 1]], [[1, 1], [1, 1, 1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1, 1, 1], [1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[1, 1, 1], [1, 1, 1], [0, 1, 1, 1, 1, 1]], [[1, 1, 1], [0, 1, 1, 1, 1], [1, 1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 9), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_00⟩ (fcons ⟨[(0, 2), (0, 8), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_01⟩ (fcons ⟨[(0, 3), (0, 7), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_02⟩ (fcons ⟨[(0, 4), (0, 6), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_03⟩ (fcons ⟨[(0, 5), (0, 5), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_04⟩ (fcons ⟨[(0, 1), (0, 1), (1, 9)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_05⟩ (fcons ⟨[(0, 1), (0, 8), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_06⟩ (fcons ⟨[(0, 1), (0, 2), (1, 8)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_07⟩ (fcons ⟨[(0, 1), (0, 7), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_08⟩ (fcons ⟨[(0, 1), (0, 3), (1, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_09⟩ (fcons ⟨[(0, 1), (0, 6), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_10⟩ (fcons ⟨[(0, 1), (0, 4), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_11⟩ (fcons ⟨[(0, 1), (0, 5), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_12⟩ (fcons ⟨[(0, 2), (0, 7), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_13⟩ (fcons ⟨[(0, 3), (0, 6), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_14⟩ (fcons ⟨[(0, 4), (0, 5), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_15⟩ (fcons ⟨[(0, 2), (0, 2), (1, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_16⟩ (fcons ⟨[(0, 2), (0, 6), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_17⟩ (fcons ⟨[(0, 2), (0, 3), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_18⟩ (fcons ⟨[(0, 2), (0, 5), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_19⟩ (fcons ⟨[(0, 2), (0, 4), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_20⟩ (fcons ⟨[(0, 3), (0, 5), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_21⟩ (fcons ⟨[(0, 4), (0, 4), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_22⟩ (fcons ⟨[(0, 3), (0, 3), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_23⟩ (fcons ⟨[(0, 3), (0, 4), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS144_24⟩ fnil)))))))))))))))))))))))))
+
+theorem twoSR145 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 4, 11, 3, 2, 0, 0⟩ : Tup), [(18, 26)]) :=
+  codes_mem (L := [[[0, 1], [0, 1], [1], [1, 1, 1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1, 1], [1, 1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1, 1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1, 1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [1], [1], [0, 1, 1, 1, 1, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1], [1, 1, 1, 1, 1, 1, 1]], [[0, 1], [1], [1, 1], [0, 1, 1, 1, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1], [1], [1, 1, 1], [0, 1, 1, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [1], [1, 1, 1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1], [0, 1, 1], [1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [0, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[0, 1], [1, 1], [1, 1], [0, 1, 1, 1, 1, 1, 1]], [[0, 1], [1, 1], [0, 1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [1, 1], [1, 1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1], [1, 1], [0, 1, 1, 1, 1], [1, 1, 1, 1]], [[0, 1], [0, 1, 1, 1], [1, 1, 1], [1, 1, 1, 1]], [[0, 1], [1, 1, 1], [1, 1, 1], [0, 1, 1, 1, 1]], [[1], [1], [0, 1, 1], [0, 1, 1, 1, 1, 1, 1, 1]], [[1], [1], [0, 1, 1, 1], [0, 1, 1, 1, 1, 1, 1]], [[1], [1], [0, 1, 1, 1, 1], [0, 1, 1, 1, 1, 1]], [[1], [0, 1, 1], [0, 1, 1], [1, 1, 1, 1, 1, 1]], [[1], [0, 1, 1], [1, 1], [0, 1, 1, 1, 1, 1, 1]], [[1], [0, 1, 1], [0, 1, 1, 1], [1, 1, 1, 1, 1]], [[1], [0, 1, 1], [1, 1, 1], [0, 1, 1, 1, 1, 1]], [[1], [0, 1, 1], [0, 1, 1, 1, 1], [1, 1, 1, 1]], [[1], [1, 1], [0, 1, 1, 1], [0, 1, 1, 1, 1, 1]], [[1], [1, 1], [0, 1, 1, 1, 1], [0, 1, 1, 1, 1]], [[1], [0, 1, 1, 1], [0, 1, 1, 1], [1, 1, 1, 1]], [[1], [0, 1, 1, 1], [1, 1, 1], [0, 1, 1, 1, 1]], [[0, 1, 1], [0, 1, 1], [1, 1], [1, 1, 1, 1, 1]], [[0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1, 1]], [[0, 1, 1], [1, 1], [1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1, 1], [1, 1], [0, 1, 1, 1], [1, 1, 1, 1]], [[0, 1, 1], [1, 1], [1, 1, 1], [0, 1, 1, 1, 1]], [[0, 1, 1], [0, 1, 1, 1], [1, 1, 1], [1, 1, 1]], [[1, 1], [1, 1], [0, 1, 1, 1], [0, 1, 1, 1, 1]], [[1, 1], [0, 1, 1, 1], [0, 1, 1, 1], [1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 8), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_00⟩ (fcons ⟨[(0, 2), (0, 7), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_01⟩ (fcons ⟨[(0, 3), (0, 6), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_02⟩ (fcons ⟨[(0, 4), (0, 5), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_03⟩ (fcons ⟨[(0, 1), (0, 1), (1, 1), (1, 8)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_04⟩ (fcons ⟨[(0, 1), (0, 7), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_05⟩ (fcons ⟨[(0, 1), (0, 2), (1, 1), (1, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_06⟩ (fcons ⟨[(0, 1), (0, 6), (1, 1), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_07⟩ (fcons ⟨[(0, 1), (0, 3), (1, 1), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_08⟩ (fcons ⟨[(0, 1), (0, 5), (1, 1), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_09⟩ (fcons ⟨[(0, 1), (0, 4), (1, 1), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_10⟩ (fcons ⟨[(0, 2), (0, 6), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_11⟩ (fcons ⟨[(0, 3), (0, 5), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_12⟩ (fcons ⟨[(0, 4), (0, 4), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_13⟩ (fcons ⟨[(0, 2), (0, 2), (1, 1), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_14⟩ (fcons ⟨[(0, 2), (0, 5), (1, 1), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_15⟩ (fcons ⟨[(0, 2), (0, 3), (1, 1), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_16⟩ (fcons ⟨[(0, 2), (0, 4), (1, 1), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_17⟩ (fcons ⟨[(0, 3), (0, 4), (1, 1), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_18⟩ (fcons ⟨[(0, 3), (0, 3), (1, 1), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_19⟩ (fcons ⟨[(0, 1), (0, 1), (1, 2), (1, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_20⟩ (fcons ⟨[(0, 1), (0, 1), (1, 3), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_21⟩ (fcons ⟨[(0, 1), (0, 1), (1, 4), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_22⟩ (fcons ⟨[(0, 1), (0, 6), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_23⟩ (fcons ⟨[(0, 1), (0, 2), (1, 2), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_24⟩ (fcons ⟨[(0, 1), (0, 5), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_25⟩ (fcons ⟨[(0, 1), (0, 3), (1, 2), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_26⟩ (fcons ⟨[(0, 1), (0, 4), (1, 2), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_27⟩ (fcons ⟨[(0, 1), (0, 2), (1, 3), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_28⟩ (fcons ⟨[(0, 1), (0, 2), (1, 4), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_29⟩ (fcons ⟨[(0, 1), (0, 4), (1, 3), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_30⟩ (fcons ⟨[(0, 1), (0, 3), (1, 3), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_31⟩ (fcons ⟨[(0, 2), (0, 5), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_32⟩ (fcons ⟨[(0, 3), (0, 4), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_33⟩ (fcons ⟨[(0, 2), (0, 2), (1, 2), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_34⟩ (fcons ⟨[(0, 2), (0, 4), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_35⟩ (fcons ⟨[(0, 2), (0, 3), (1, 2), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_36⟩ (fcons ⟨[(0, 3), (0, 3), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_37⟩ (fcons ⟨[(0, 2), (0, 2), (1, 3), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_38⟩ (fcons ⟨[(0, 2), (0, 3), (1, 3), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS145_39⟩ fnil))))))))))))))))))))))))))))))))))))))))
+
+theorem twoSR146 : TwoRowS (fun _ _ _ _ => False) ((⟨1, 4, 11, 3, 0, 0, 0⟩ : Tup), [(17, 27), (18, 26)]) :=
+  codes_mem (L := [[[0], [1], [1], [1], [1, 1, 1, 1, 1, 1, 1, 1]], [[0], [1], [1], [1, 1], [1, 1, 1, 1, 1, 1, 1]], [[0], [1], [1], [1, 1, 1], [1, 1, 1, 1, 1, 1]], [[0], [1], [1], [1, 1, 1, 1], [1, 1, 1, 1, 1]], [[0], [1], [1, 1], [1, 1], [1, 1, 1, 1, 1, 1]], [[0], [1], [1, 1], [1, 1, 1], [1, 1, 1, 1, 1]], [[0], [1], [1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[0], [1], [1, 1, 1], [1, 1, 1], [1, 1, 1, 1]], [[0], [1, 1], [1, 1], [1, 1], [1, 1, 1, 1, 1]], [[0], [1, 1], [1, 1], [1, 1, 1], [1, 1, 1, 1]], [[0], [1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 1), (0, 1), (0, 8), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_00⟩ (fcons ⟨[(0, 1), (0, 1), (0, 2), (0, 7), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_01⟩ (fcons ⟨[(0, 1), (0, 1), (0, 3), (0, 6), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_02⟩ (fcons ⟨[(0, 1), (0, 1), (0, 4), (0, 5), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_03⟩ (fcons ⟨[(0, 1), (0, 2), (0, 2), (0, 6), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_04⟩ (fcons ⟨[(0, 1), (0, 2), (0, 3), (0, 5), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_05⟩ (fcons ⟨[(0, 1), (0, 2), (0, 4), (0, 4), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_06⟩ (fcons ⟨[(0, 1), (0, 3), (0, 3), (0, 4), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_07⟩ (fcons ⟨[(0, 2), (0, 2), (0, 2), (0, 5), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_08⟩ (fcons ⟨[(0, 2), (0, 2), (0, 3), (0, 4), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_09⟩ (fcons ⟨[(0, 2), (0, 3), (0, 3), (0, 3), (1, 0)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS146_10⟩ fnil)))))))))))
+
+theorem twoSR147 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 5, 11, 3, 3, 0, 0⟩ : Tup), [(20, 27)]) :=
+  codes_mem (L := [[[0, 1], [0, 1], [0, 1], [1], [1, 1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [0, 1], [1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [0, 1], [1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [0, 1], [0, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[0, 1], [0, 1], [1], [1], [0, 1, 1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1], [0, 1, 1], [1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1], [1, 1], [0, 1, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1], [0, 1, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1], [1, 1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1], [0, 1, 1, 1, 1], [1, 1, 1, 1]], [[0, 1], [0, 1], [0, 1, 1], [1, 1], [1, 1, 1, 1, 1]], [[0, 1], [0, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1, 1]], [[0, 1], [0, 1], [1, 1], [1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1], [0, 1], [1, 1], [0, 1, 1, 1], [1, 1, 1, 1]], [[0, 1], [0, 1], [1, 1], [1, 1, 1], [0, 1, 1, 1, 1]], [[0, 1], [0, 1], [0, 1, 1, 1], [1, 1, 1], [1, 1, 1]], [[0, 1], [1], [1], [0, 1, 1], [0, 1, 1, 1, 1, 1, 1]], [[0, 1], [1], [1], [0, 1, 1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1], [1], [1], [0, 1, 1, 1, 1], [0, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1], [0, 1, 1], [1, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1], [1, 1], [0, 1, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1], [0, 1, 1, 1], [1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1], [1, 1, 1], [0, 1, 1, 1, 1]], [[0, 1], [1], [1, 1], [0, 1, 1, 1], [0, 1, 1, 1, 1]], [[0, 1], [1], [0, 1, 1, 1], [0, 1, 1, 1], [1, 1, 1]], [[0, 1], [0, 1, 1], [0, 1, 1], [1, 1], [1, 1, 1, 1]], [[0, 1], [0, 1, 1], [0, 1, 1], [1, 1, 1], [1, 1, 1]], [[0, 1], [0, 1, 1], [1, 1], [1, 1], [0, 1, 1, 1, 1]], [[0, 1], [0, 1, 1], [1, 1], [0, 1, 1, 1], [1, 1, 1]], [[0, 1], [1, 1], [1, 1], [0, 1, 1, 1], [0, 1, 1, 1]], [[1], [1], [0, 1, 1], [0, 1, 1], [0, 1, 1, 1, 1, 1]], [[1], [1], [0, 1, 1], [0, 1, 1, 1], [0, 1, 1, 1, 1]], [[1], [1], [0, 1, 1, 1], [0, 1, 1, 1], [0, 1, 1, 1]], [[1], [0, 1, 1], [0, 1, 1], [0, 1, 1], [1, 1, 1, 1]], [[1], [0, 1, 1], [0, 1, 1], [1, 1], [0, 1, 1, 1, 1]], [[1], [0, 1, 1], [0, 1, 1], [0, 1, 1, 1], [1, 1, 1]], [[1], [0, 1, 1], [1, 1], [0, 1, 1, 1], [0, 1, 1, 1]], [[0, 1, 1], [0, 1, 1], [0, 1, 1], [1, 1], [1, 1, 1]], [[0, 1, 1], [0, 1, 1], [1, 1], [1, 1], [0, 1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 7), (1, 1), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_00⟩ (fcons ⟨[(0, 2), (0, 6), (1, 1), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_01⟩ (fcons ⟨[(0, 3), (0, 5), (1, 1), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_02⟩ (fcons ⟨[(0, 4), (0, 4), (1, 1), (1, 1), (1, 1)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_03⟩ (fcons ⟨[(0, 1), (0, 1), (1, 1), (1, 1), (1, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_04⟩ (fcons ⟨[(0, 1), (0, 6), (1, 1), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_05⟩ (fcons ⟨[(0, 1), (0, 2), (1, 1), (1, 1), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_06⟩ (fcons ⟨[(0, 1), (0, 5), (1, 1), (1, 1), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_07⟩ (fcons ⟨[(0, 1), (0, 3), (1, 1), (1, 1), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_08⟩ (fcons ⟨[(0, 1), (0, 4), (1, 1), (1, 1), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_09⟩ (fcons ⟨[(0, 2), (0, 5), (1, 1), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_10⟩ (fcons ⟨[(0, 3), (0, 4), (1, 1), (1, 1), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_11⟩ (fcons ⟨[(0, 2), (0, 2), (1, 1), (1, 1), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_12⟩ (fcons ⟨[(0, 2), (0, 4), (1, 1), (1, 1), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_13⟩ (fcons ⟨[(0, 2), (0, 3), (1, 1), (1, 1), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_14⟩ (fcons ⟨[(0, 3), (0, 3), (1, 1), (1, 1), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_15⟩ (fcons ⟨[(0, 1), (0, 1), (1, 1), (1, 2), (1, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_16⟩ (fcons ⟨[(0, 1), (0, 1), (1, 1), (1, 3), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_17⟩ (fcons ⟨[(0, 1), (0, 1), (1, 1), (1, 4), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_18⟩ (fcons ⟨[(0, 1), (0, 5), (1, 1), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_19⟩ (fcons ⟨[(0, 1), (0, 2), (1, 1), (1, 2), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_20⟩ (fcons ⟨[(0, 1), (0, 4), (1, 1), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_21⟩ (fcons ⟨[(0, 1), (0, 3), (1, 1), (1, 2), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_22⟩ (fcons ⟨[(0, 1), (0, 2), (1, 1), (1, 3), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_23⟩ (fcons ⟨[(0, 1), (0, 3), (1, 1), (1, 3), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_24⟩ (fcons ⟨[(0, 2), (0, 4), (1, 1), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_25⟩ (fcons ⟨[(0, 3), (0, 3), (1, 1), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_26⟩ (fcons ⟨[(0, 2), (0, 2), (1, 1), (1, 2), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_27⟩ (fcons ⟨[(0, 2), (0, 3), (1, 1), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_28⟩ (fcons ⟨[(0, 2), (0, 2), (1, 1), (1, 3), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_29⟩ (fcons ⟨[(0, 1), (0, 1), (1, 2), (1, 2), (1, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_30⟩ (fcons ⟨[(0, 1), (0, 1), (1, 2), (1, 3), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_31⟩ (fcons ⟨[(0, 1), (0, 1), (1, 3), (1, 3), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_32⟩ (fcons ⟨[(0, 1), (0, 4), (1, 2), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_33⟩ (fcons ⟨[(0, 1), (0, 2), (1, 2), (1, 2), (1, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_34⟩ (fcons ⟨[(0, 1), (0, 3), (1, 2), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_35⟩ (fcons ⟨[(0, 1), (0, 2), (1, 2), (1, 3), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_36⟩ (fcons ⟨[(0, 2), (0, 3), (1, 2), (1, 2), (1, 2)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_37⟩ (fcons ⟨[(0, 2), (0, 2), (1, 2), (1, 2), (1, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS147_38⟩ fnil)))))))))))))))))))))))))))))))))))))))
+
+theorem twoSR148 : TwoRowS (fun _ _ _ _ => False) ((⟨0, 5, 14, 6, 0, 0, 0⟩ : Tup), [(19, 36), (20, 35)]) :=
+  codes_mem (L := [[[1], [1], [1], [1], [1, 1, 1, 1, 1, 1, 1, 1, 1, 1]], [[1], [1], [1], [1, 1], [1, 1, 1, 1, 1, 1, 1, 1, 1]], [[1], [1], [1], [1, 1, 1], [1, 1, 1, 1, 1, 1, 1, 1]], [[1], [1], [1], [1, 1, 1, 1], [1, 1, 1, 1, 1, 1, 1]], [[1], [1], [1], [1, 1, 1, 1, 1], [1, 1, 1, 1, 1, 1]], [[1], [1], [1, 1], [1, 1], [1, 1, 1, 1, 1, 1, 1, 1]], [[1], [1], [1, 1], [1, 1, 1], [1, 1, 1, 1, 1, 1, 1]], [[1], [1], [1, 1], [1, 1, 1, 1], [1, 1, 1, 1, 1, 1]], [[1], [1], [1, 1], [1, 1, 1, 1, 1], [1, 1, 1, 1, 1]], [[1], [1], [1, 1, 1], [1, 1, 1], [1, 1, 1, 1, 1, 1]], [[1], [1], [1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1, 1]], [[1], [1], [1, 1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[1], [1, 1], [1, 1], [1, 1], [1, 1, 1, 1, 1, 1, 1]], [[1], [1, 1], [1, 1], [1, 1, 1], [1, 1, 1, 1, 1, 1]], [[1], [1, 1], [1, 1], [1, 1, 1, 1], [1, 1, 1, 1, 1]], [[1], [1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1, 1, 1]], [[1], [1, 1], [1, 1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[1], [1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1, 1]], [[1, 1], [1, 1], [1, 1], [1, 1], [1, 1, 1, 1, 1, 1]], [[1, 1], [1, 1], [1, 1], [1, 1, 1], [1, 1, 1, 1, 1]], [[1, 1], [1, 1], [1, 1], [1, 1, 1, 1], [1, 1, 1, 1]], [[1, 1], [1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1, 1]], [[1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1], [1, 1, 1]]]) (by decide +kernel)
+    (fcons ⟨[(0, 1), (0, 1), (0, 1), (0, 1), (0, 10)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_00⟩ (fcons ⟨[(0, 1), (0, 1), (0, 1), (0, 2), (0, 9)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_01⟩ (fcons ⟨[(0, 1), (0, 1), (0, 1), (0, 3), (0, 8)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_02⟩ (fcons ⟨[(0, 1), (0, 1), (0, 1), (0, 4), (0, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_03⟩ (fcons ⟨[(0, 1), (0, 1), (0, 1), (0, 5), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_04⟩ (fcons ⟨[(0, 1), (0, 1), (0, 2), (0, 2), (0, 8)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_05⟩ (fcons ⟨[(0, 1), (0, 1), (0, 2), (0, 3), (0, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_06⟩ (fcons ⟨[(0, 1), (0, 1), (0, 2), (0, 4), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_07⟩ (fcons ⟨[(0, 1), (0, 1), (0, 2), (0, 5), (0, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_08⟩ (fcons ⟨[(0, 1), (0, 1), (0, 3), (0, 3), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_09⟩ (fcons ⟨[(0, 1), (0, 1), (0, 3), (0, 4), (0, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_10⟩ (fcons ⟨[(0, 1), (0, 1), (0, 4), (0, 4), (0, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_11⟩ (fcons ⟨[(0, 1), (0, 2), (0, 2), (0, 2), (0, 7)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_12⟩ (fcons ⟨[(0, 1), (0, 2), (0, 2), (0, 3), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_13⟩ (fcons ⟨[(0, 1), (0, 2), (0, 2), (0, 4), (0, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_14⟩ (fcons ⟨[(0, 1), (0, 2), (0, 3), (0, 3), (0, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_15⟩ (fcons ⟨[(0, 1), (0, 2), (0, 3), (0, 4), (0, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_16⟩ (fcons ⟨[(0, 1), (0, 3), (0, 3), (0, 3), (0, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_17⟩ (fcons ⟨[(0, 2), (0, 2), (0, 2), (0, 2), (0, 6)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_18⟩ (fcons ⟨[(0, 2), (0, 2), (0, 2), (0, 3), (0, 5)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_19⟩ (fcons ⟨[(0, 2), (0, 2), (0, 2), (0, 4), (0, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_20⟩ (fcons ⟨[(0, 2), (0, 2), (0, 3), (0, 3), (0, 4)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_21⟩ (fcons ⟨[(0, 2), (0, 3), (0, 3), (0, 3), (0, 3)], Multiset.coe_eq_coe.2 (by decide +kernel), twoS148_22⟩ fnil)))))))))))))))))))))))
+
+end SevenFifths
