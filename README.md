@@ -15,6 +15,19 @@ Lean 4.33.1 and Mathlib v4.33.1. To check everything:
 
 The last command should print only `propext`, `Classical.choice` and `Quot.sound`.
 
+The files are grouped into folders. The module names are flat (`import SFDefs`), and `lakefile.toml` tells Lake in
+which folder each module is.
+
+- `SevenFifths.lean`: the main theorem. `Axioms.lean`: prints the axioms it depends on.
+- `General/`: the general arguments: definitions, the queue estimate, profiles, joins, prices, the local screen and
+  the induction.
+- `Screen/`: the local classification and its scores (`SFSc*`).
+- `Placements/`: the placement facts (`SFPl*`).
+- `Finite/`: finite certificates for placements (`SFFin*`).
+- `Cores/`: the sum-order test and the families built on it (`SFDs*`).
+
+The subfolders (for example `Placements/Y6G/`) hold generated tables and certificates, one family per folder.
+
 There are 5578 files. Compiling all of them takes about 23 hours of single-job time on an Apple M4 Pro (under 3 hours
 with seven jobs at once). A few files need up to 8 GB of memory, so on a machine with little memory limit the number of
 jobs that run at the same time.
